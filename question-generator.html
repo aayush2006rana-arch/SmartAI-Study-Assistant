@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Question Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="premium-ai-bg">
+    <div class="bg-grid"></div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+</div>
+
+<nav class="navbar glass">
+
+<a href="index.html" class="logo">
+Smart<span>AI</span>
+</a>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="index.html#features">Features</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="question-section">
+
+<div class="question-header">
+
+<h1>AI Question Generator</h1>
+
+<p>
+Generate MCQs, Viva Questions,
+Short Question from notes, PDFs Files.
+
+</div>
+
+<div class="question-box glass">
+
+<textarea
+id="questionText"
+placeholder="Paste your notes here..."
+></textarea>
+
+<div class="question-upload-box">
+
+    <label class="question-upload-btn" for="questionPdf">
+        📄 Upload PDF
+    </label>
+
+    <input
+        type="file"
+        id="questionPdf"
+        accept="application/pdf"
+        hidden
+    >
+
+    <span id="questionFileName">
+        No PDF selected
+    </span>
+
+</div>
+
+<div class="question-types">
+
+<label>
+<input type="checkbox" value="mcq">
+ MCQ
+</label>
+
+<label>
+<input type="checkbox" value="viva">
+ Viva
+</label>
+
+<label>
+<input type="checkbox" value="short">
+ Short Questions
+</label>
+
+</div>
+
+<button
+class="planner-btn"
+onclick="generateQuestions()">
+
+Generate Questions
+
+</button>
+
+</div>
+
+<div
+id="questionOutput"
+class="question-output">
+
+</div>
+
+<div class="question-history-header">
+    <h2>Question History</h2>
+</div>
+
+<div id="questionHistory"></div>
+
+</section>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+
+<script>
+VANTA.WAVES({
+    el: "body",
+    mouseControls: true,
+    touchControls: true,
+    gyroControls: false,
+    minHeight: 200,
+    minWidth: 200,
+    scale: 1,
+    scaleMobile: 1,
+    color: 0x3f51ff,
+    shininess: 40,
+    waveHeight: 20,
+    waveSpeed: 0.8,
+    zoom: 0.9
+});
+</script>
+<script src="aurora.js"></script>
+<script src="stats.js"></script>
+<script src="question-generator.js"></script>
+<script src="profile.js"></script>
+
+</body>
+</html>

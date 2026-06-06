@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="premium-ai-bg">
+    <div class="bg-grid"></div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+</div>
+<nav class="navbar glass">
+
+    <a href="index.html" class="logo">
+        Smart<span>AI</span>
+    </a>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+</nav>
+
+<div class="chatbot-layout">    
+
+    <!-- SIDEBAR -->
+
+    <div class="chat-sidebar glass">
+
+        <button class="sidebar-btn" onclick="newChat()">
+            + New Chat
+        </button>
+
+        <button class="sidebar-btn" onclick="showChatHistory()">
+            Chat History
+        </button>
+        <div id="historyList"></div>
+
+        <label class="upload-btn" for="chatPdf">
+            Upload PDF
+        </label>
+
+        <input
+            type="file"
+            id="chatPdf"
+            accept="application/pdf"
+            style="display:none;"
+            onchange="uploadChatPDF(event)"
+>
+
+        <label class="upload-btn" for="chatImage">
+            Upload Image
+        </label>
+
+        <input
+            type="file"
+            id="chatImage"
+            accept="image/*"
+            style="display:none;"
+            onchange="uploadChatImage(event)"
+>
+
+    </div>
+
+    <!-- CHAT AREA -->
+
+    <div class="chat-area glass">
+
+        <div class="welcome-box">
+
+            <h1>Smart AI Assistant</h1>
+
+            <p>
+                Ask doubts, upload notes, generate summaries,
+                create study plans and learn smarter.
+            </p>
+
+        </div>
+
+        <div id="chatMessages"></div>
+
+        <div class="chat-input-container">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Message Smart AI..."
+            >
+
+<button
+id="sendBtn"
+onclick="sendMessage()">
+Send
+</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="chatbot.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+
+<script>
+VANTA.WAVES({
+    el: "body",
+    mouseControls: true,
+    touchControls: true,
+    gyroControls: false,
+    minHeight: 200,
+    minWidth: 200,
+    scale: 1,
+    scaleMobile: 1,
+    color: 0x3f51ff,
+    shininess: 40,
+    waveHeight: 20,
+    waveSpeed: 0.8,
+    zoom: 0.9
+});
+</script>
+<script src="aurora.js"></script>
+<div id="smartToast" class="smart-toast"></div>
+<script src="stats.js"></script>
+
+</body>
+</html>

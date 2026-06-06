@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Progress Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="premium-ai-bg">
+    <div class="bg-grid"></div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar glass">
+
+<a href="index.html" class="logo">
+Smart<span>AI</span>
+</a>
+
+<ul class="nav-links">
+
+<li>
+<a href="index.html">Home</a>
+</li>
+
+<li>
+<a href="index.html#features">Features</a>
+</li>
+
+<li>
+<a href="about.html">About</a>
+</li>
+
+<li>
+<a href="contact.html">Contact</a>
+</li>
+
+</ul>
+
+</nav>
+
+<section class="progress-section">
+
+    <div class="progress-header">
+        <h1>Progress Tracker</h1>
+        <p>Track your learning activity, study performance, and weekly goals in one place.</p>
+    </div>
+
+    <div class="progress-grid">
+
+        <div class="progress-card glass">
+            <div class="progress-icon">⏳</div>
+            <h3>Study Hours</h3>
+            <div  id="studyHoursValue"
+                  class="progress-number">
+
+                  0%
+
+            </div>
+            <div class="progress-bar">
+                <span id="studyHoursBar"></span>
+            </div>
+        </div>
+
+        <div class="progress-card glass">
+            <div class="progress-icon">✅</div>
+            <h3>Tasks Completed</h3>
+            <div class="progress-number">50%</div>
+            <div class="progress-bar">
+                <span style="width:50%;"></span>
+            </div>
+        </div>
+
+        <div class="progress-card glass">
+            <div class="progress-icon">🎯</div>
+            <h3>Weekly Goal</h3>
+            <div class="progress-number">80%</div>
+            <div class="progress-bar">
+                <span style="width:80%;"></span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="progress-summary glass">
+        <h2>Weekly Performance</h2>
+
+        <div class="weekly-bars">
+            <div><span style="height:45%;"></span><p>Mon</p></div>
+            <div><span style="height:65%;"></span><p>Tue</p></div>
+            <div><span style="height:35%;"></span><p>Wed</p></div>
+            <div><span style="height:80%;"></span><p>Thu</p></div>
+            <div><span style="height:55%;"></span><p>Fri</p></div>
+            <div><span style="height:90%;"></span><p>Sat</p></div>
+            <div><span style="height:70%;"></span><p>Sun</p></div>
+        </div>
+    </div>
+
+</section>
+<script src="progress.js"></script>
+<script src="profile.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+
+<script>
+VANTA.WAVES({
+    el: "body",
+    mouseControls: true,
+    touchControls: true,
+    gyroControls: false,
+    minHeight: 200,
+    minWidth: 200,
+    scale: 1,
+    scaleMobile: 1,
+    color: 0x3f51ff,
+    shininess: 40,
+    waveHeight: 20,
+    waveSpeed: 0.8,
+    zoom: 0.9
+});
+</script>
+<script src="aurora.js"></script>
+<script src="stats.js"></script>
+
+
+</body>
+</html>

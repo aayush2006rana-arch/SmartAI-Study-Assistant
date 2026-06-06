@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Notes Summarizer</title>
+    <link rel="stylesheet" href="summarizer.css">
+</head>
+
+<body>
+    <div class="premium-ai-bg">
+    <div class="bg-grid"></div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+</div>
+    
+
+<nav class="navbar glass">
+    <a href="index.html" class="logo">Smart<span>AI</span></a>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="summarizer-page">
+
+    <div class="summarizer-card glass">
+
+        <h1>AI Notes Summarizer</h1>
+
+        <p class="subtitle">
+            Paste your notes and get an instant AI-generated summary.
+        </p>
+
+        <div class="split-container">
+
+            <div class="input-panel">
+                <h2>📝 Input Notes</h2>
+                <textarea id="notesInput" placeholder="Paste your notes here..."></textarea>
+            </div>
+
+            <div class="summary-panel">
+
+                <div class="summary-header">
+                    <h2>📄 Generated Summary</h2>
+
+                    <button id="copyBtn" class="copy-icon-btn" title="Copy Summary">
+                        <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                            <rect x="8" y="8" width="11" height="11" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <rect x="5" y="5" width="11" height="11" rx="2" stroke="currentColor" stroke-width="2" opacity="0.6"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="summary-container" id="summaryOutput">
+                    <div class="empty-state">
+                        Your AI generated summary will appear here...
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="action-row">
+
+            <div class="custom-file-upload">
+                <label for="pdfFile" class="upload-btn">📄 Upload PDF</label>
+                <input type="file" id="pdfFile" hidden>
+                <span id="fileName">
+                    No file selected
+                </span>
+
+                <button id="removeFileBtn"
+                        class="remove-file-btn"
+                        type="button">
+                            ×
+                </button>
+            </div>
+
+            <button id="summarizeBtn">
+                Generate Summary
+            </button>
+
+        </div>
+
+        <div class="loader" id="loader">
+            Generating Summary...
+        </div>
+
+    </div>
+
+</section>
+<script src="stats.js"></script>
+<script src="summarizer.js"></script>
+<script src="profile.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+
+<script>
+VANTA.WAVES({
+    el: "body",
+    mouseControls: true,
+    touchControls: true,
+    gyroControls: false,
+    minHeight: 200,
+    minWidth: 200,
+    scale: 1,
+    scaleMobile: 1,
+    color: 0x3f51ff,
+    shininess: 40,
+    waveHeight: 20,
+    waveSpeed: 0.8,
+    zoom: 0.9
+});
+</script>
+<script src="aurora.js"></script>
+
+</body>
+</html>

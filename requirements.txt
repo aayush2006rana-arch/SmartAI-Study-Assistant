@@ -1,0 +1,9 @@
+Flask
+flask-cors
+Flask-SQLAlchemy
+gunicorn
+werkzeug
+PyPDF2
+pillow
+pytesseract
+requests
